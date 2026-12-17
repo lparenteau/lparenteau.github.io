@@ -1,49 +1,40 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>probabilities on LAURENT PARENTEAU</title>
+    <title>Probabilities on LAURENT PARENTEAU</title>
     <link>https://laurentparenteau.com/tags/probabilities/</link>
-    <description>Recent content in probabilities on LAURENT PARENTEAU</description>
+    <description>Recent content in Probabilities on LAURENT PARENTEAU</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 20 Aug 2024 16:43:42 -0400</lastBuildDate><atom:link href="https://laurentparenteau.com/tags/probabilities/atom.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 20 Aug 2024 16:43:42 -0400</lastBuildDate>
+    <atom:link href="https://laurentparenteau.com/tags/probabilities/atom.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>The Delicate Balance: Maintaining Positivity While Grounding Decisions in Data</title>
-      <link>https://laurentparenteau.com/posts/the-delicate-balance-maintaining-positivity-while-grounding-decisions-in-data/</link>
+      <link>https://laurentparenteau.com/posts/the-delicate-balance--maintaining-positivity-while-grounding-decisions-in-data/</link>
       <pubDate>Tue, 20 Aug 2024 16:43:42 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/the-delicate-balance-maintaining-positivity-while-grounding-decisions-in-data/</guid>
-      <description>As a leader, your mindset can make all the difference between success and failure. Having a consistently positive, optimistic attitude is crucial - it helps you overcome challenges, discover novel solutions, and inspire your team. However, it&amp;rsquo;s a fine line to walk between productive positivity and the dangerous pitfalls of wishful thinking or willful blindness.
- &amp;ldquo;It&amp;rsquo;s not about having a positive attitude, it&amp;rsquo;s about having the right positive attitude.&amp;rdquo; - Jim Collins, author of Good to Great</description>
+      <guid>https://laurentparenteau.com/posts/the-delicate-balance--maintaining-positivity-while-grounding-decisions-in-data/</guid>
+      <description>As a leader, your mindset can make all the difference between success and failure. Having a consistently positive, optimistic attitude is crucial - it helps you overcome challenges, discover novel solutions, and inspire your team. However, it&amp;rsquo;s a fine line to walk between productive positivity and the dangerous pitfalls of wishful thinking or willful blindness.&#xA;&amp;ldquo;It&amp;rsquo;s not about having a positive attitude, it&amp;rsquo;s about having the right positive attitude.&amp;rdquo; - Jim Collins, author of Good to Great</description>
     </item>
-    
     <item>
       <title>Exponential Growth: Myth, Reality, and Strategic Considerations</title>
-      <link>https://laurentparenteau.com/posts/exponential-growth-myth-reality-and-strategic-considerations/</link>
+      <link>https://laurentparenteau.com/posts/exponential-growth--myth-reality-and-strategic-considerations/</link>
       <pubDate>Thu, 04 Jul 2024 11:37:11 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/exponential-growth-myth-reality-and-strategic-considerations/</guid>
+      <guid>https://laurentparenteau.com/posts/exponential-growth--myth-reality-and-strategic-considerations/</guid>
       <description>We&amp;rsquo;ve all heard the Indian story of the man who asked for his reward to be 1 grain of wheat placed on the 1st square of a chessboard and doubling the number of grains on each subsequent square. While there are only 64 squares, you&amp;rsquo;d need 2,000 times the world&amp;rsquo;s wheat production to provide that reward. This famous story shows our lack of intuition about exponential growth and its power.</description>
     </item>
-    
     <item>
       <title>Decoding Success and Failure: A Rational Approach</title>
-      <link>https://laurentparenteau.com/posts/decoding-success-and-failure-a-rational-approach/</link>
+      <link>https://laurentparenteau.com/posts/decoding-success-and-failure--a-rational-approach/</link>
       <pubDate>Wed, 01 Nov 2023 07:08:39 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/decoding-success-and-failure-a-rational-approach/</guid>
+      <guid>https://laurentparenteau.com/posts/decoding-success-and-failure--a-rational-approach/</guid>
       <description>In the ever-evolving world of software engineering, we are often presented with the challenge of assessing successes and failures. When evaluating our own performance, we frequently attribute our successes to our skills and our failures to bad luck. However, when it comes to evaluating the results of our competitors, the tendency is quite the opposite: we tend to ascribe their failures to a lack of skill and their successes to sheer luck.</description>
     </item>
-    
     <item>
       <title>Embracing the Grey: A Probabilistic Approach to Engineering Decision-Making</title>
-      <link>https://laurentparenteau.com/posts/embracing-the-grey-a-probabilistic-approach-to-engineering-decision-making/</link>
+      <link>https://laurentparenteau.com/posts/embracing-the-grey--a-probabilistic-approach-to-engineering-decision-making/</link>
       <pubDate>Fri, 20 Oct 2023 07:10:12 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/embracing-the-grey-a-probabilistic-approach-to-engineering-decision-making/</guid>
-      <description>I&amp;rsquo;ve seen my fair share of successes and failures in the world of technology. Throughout the years, I&amp;rsquo;ve come across various approaches to decision-making and problem-solving, each with its own set of principles and methodologies. However, one idea that recently struck a chord with me is the concept of &amp;ldquo;thinking in bets&amp;rdquo; as outlined by Annie Duke in her book of the same name.
-I&amp;rsquo;d like to explore how this concept can revolutionize the way we make decisions in the field of software engineering and challenge the conventional wisdom that often prevails.</description>
+      <guid>https://laurentparenteau.com/posts/embracing-the-grey--a-probabilistic-approach-to-engineering-decision-making/</guid>
+      <description>I&amp;rsquo;ve seen my fair share of successes and failures in the world of technology. Throughout the years, I&amp;rsquo;ve come across various approaches to decision-making and problem-solving, each with its own set of principles and methodologies. However, one idea that recently struck a chord with me is the concept of &amp;ldquo;thinking in bets&amp;rdquo; as outlined by Annie Duke in her book of the same name.&#xA;I&amp;rsquo;d like to explore how this concept can revolutionize the way we make decisions in the field of software engineering and challenge the conventional wisdom that often prevails.</description>
     </item>
-    
   </channel>
 </rss>

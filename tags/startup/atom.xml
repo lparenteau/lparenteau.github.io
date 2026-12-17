@@ -1,130 +1,96 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>startup on LAURENT PARENTEAU</title>
+    <title>Startup on LAURENT PARENTEAU</title>
     <link>https://laurentparenteau.com/tags/startup/</link>
-    <description>Recent content in startup on LAURENT PARENTEAU</description>
+    <description>Recent content in Startup on LAURENT PARENTEAU</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 26 Aug 2025 15:02:42 -0400</lastBuildDate><atom:link href="https://laurentparenteau.com/tags/startup/atom.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 26 Aug 2025 15:02:42 -0400</lastBuildDate>
+    <atom:link href="https://laurentparenteau.com/tags/startup/atom.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Growth Summary: 00 - 05</title>
       <link>https://laurentparenteau.com/posts/growth-summary-00-05/</link>
       <pubDate>Tue, 26 Aug 2025 15:02:42 -0400</pubDate>
-      
       <guid>https://laurentparenteau.com/posts/growth-summary-00-05/</guid>
-      <description>I started a newsletter almost one year ago, and I have really enjoyed doing that. It&amp;rsquo;s a great way to discuss and share insights on product engineering, leadership, and personnel growth. I&amp;rsquo;m also sharing articles, events, and any other interesting tidbits I find.
-Past editions aren&amp;rsquo;t available online, and while some parts may not be relevant (such as events), it would be interesting to summarize a few of them into a single blog post.</description>
+      <description>I started a newsletter almost one year ago, and I have really enjoyed doing that. It&amp;rsquo;s a great way to discuss and share insights on product engineering, leadership, and personnel growth. I&amp;rsquo;m also sharing articles, events, and any other interesting tidbits I find.&#xA;Past editions aren&amp;rsquo;t available online, and while some parts may not be relevant (such as events), it would be interesting to summarize a few of them into a single blog post.</description>
     </item>
-    
     <item>
       <title>Escaping the Valley of Death: Gradient Descent Strategies for Startup Survival</title>
-      <link>https://laurentparenteau.com/posts/escaping-the-valley-of-death-gradient-descent-strategies-for-startup-survival/</link>
+      <link>https://laurentparenteau.com/posts/escaping-the-valley-of-death--gradient-descent-strategies-for-startup-survival/</link>
       <pubDate>Wed, 16 Oct 2024 13:48:09 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/escaping-the-valley-of-death-gradient-descent-strategies-for-startup-survival/</guid>
-      <description>In machine learning (core to neural network, AI, and LLM), gradient descent is a robust optimization algorithm used to find the minimum of a function. It works by iteratively stepping toward the steepest descent, gradually honing in on the optimal solution.
-In the startup world, founders embark on a journey to find product/market fit (PMF)—that magical inflection point where their product perfectly satisfies a strong market demand. This process often involves continuous iteration, pivoting when necessary, and refining their offering based on market feedback.</description>
+      <guid>https://laurentparenteau.com/posts/escaping-the-valley-of-death--gradient-descent-strategies-for-startup-survival/</guid>
+      <description>In machine learning (core to neural network, AI, and LLM), gradient descent is a robust optimization algorithm used to find the minimum of a function. It works by iteratively stepping toward the steepest descent, gradually honing in on the optimal solution.&#xA;In the startup world, founders embark on a journey to find product/market fit (PMF)—that magical inflection point where their product perfectly satisfies a strong market demand. This process often involves continuous iteration, pivoting when necessary, and refining their offering based on market feedback.</description>
     </item>
-    
     <item>
       <title>The Ultimate Guide to Product-Market Fit</title>
       <link>https://laurentparenteau.com/posts/the-ultimate-guide-to-product-market-fit/</link>
       <pubDate>Wed, 25 Sep 2024 16:16:15 -0400</pubDate>
-      
       <guid>https://laurentparenteau.com/posts/the-ultimate-guide-to-product-market-fit/</guid>
-      <description>In tech startups, achieving product-market fit (PMF) is often the difference between success and failure. This comprehensive guide will walk you through the essentials of PMF: what it is, how to recognize it, strategies for achieving it, and why it&amp;rsquo;s crucial to prioritize it over technical improvements. Let&amp;rsquo;s dive in.
-Recognizing Product-Market Fit Product-market fit, a term coined by Andy Rachleff, occurs when you have a unique product offering that people desperately want.</description>
+      <description>In tech startups, achieving product-market fit (PMF) is often the difference between success and failure. This comprehensive guide will walk you through the essentials of PMF: what it is, how to recognize it, strategies for achieving it, and why it&amp;rsquo;s crucial to prioritize it over technical improvements. Let&amp;rsquo;s dive in.&#xA;Recognizing Product-Market Fit Product-market fit, a term coined by Andy Rachleff, occurs when you have a unique product offering that people desperately want.</description>
     </item>
-    
     <item>
       <title>The Delicate Balance: Maintaining Positivity While Grounding Decisions in Data</title>
-      <link>https://laurentparenteau.com/posts/the-delicate-balance-maintaining-positivity-while-grounding-decisions-in-data/</link>
+      <link>https://laurentparenteau.com/posts/the-delicate-balance--maintaining-positivity-while-grounding-decisions-in-data/</link>
       <pubDate>Tue, 20 Aug 2024 16:43:42 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/the-delicate-balance-maintaining-positivity-while-grounding-decisions-in-data/</guid>
-      <description>As a leader, your mindset can make all the difference between success and failure. Having a consistently positive, optimistic attitude is crucial - it helps you overcome challenges, discover novel solutions, and inspire your team. However, it&amp;rsquo;s a fine line to walk between productive positivity and the dangerous pitfalls of wishful thinking or willful blindness.
- &amp;ldquo;It&amp;rsquo;s not about having a positive attitude, it&amp;rsquo;s about having the right positive attitude.&amp;rdquo; - Jim Collins, author of Good to Great</description>
+      <guid>https://laurentparenteau.com/posts/the-delicate-balance--maintaining-positivity-while-grounding-decisions-in-data/</guid>
+      <description>As a leader, your mindset can make all the difference between success and failure. Having a consistently positive, optimistic attitude is crucial - it helps you overcome challenges, discover novel solutions, and inspire your team. However, it&amp;rsquo;s a fine line to walk between productive positivity and the dangerous pitfalls of wishful thinking or willful blindness.&#xA;&amp;ldquo;It&amp;rsquo;s not about having a positive attitude, it&amp;rsquo;s about having the right positive attitude.&amp;rdquo; - Jim Collins, author of Good to Great</description>
     </item>
-    
     <item>
       <title>The Startup Prioritization Playbook: A Simple Framework for Maximum Impact</title>
-      <link>https://laurentparenteau.com/posts/the-startup-prioritization-playbook-a-simple-framework-for-maximum-impact/</link>
+      <link>https://laurentparenteau.com/posts/the-startup-prioritization-playbook--a-simple-framework-for-maximum-impact/</link>
       <pubDate>Fri, 16 Aug 2024 14:40:19 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/the-startup-prioritization-playbook-a-simple-framework-for-maximum-impact/</guid>
-      <description>Time flies, competition moves, and money runs out. This environment is the harsh reality that every startup confronts. With countless tasks to accomplish and limited resources, startups are perpetually in a race against time. The question is not whether you can do everything—you can&amp;rsquo;t—but how do you decide what to do first?
-The art of prioritization is crucial for startup success, yet it must be more widely recognized and done appropriately.</description>
+      <guid>https://laurentparenteau.com/posts/the-startup-prioritization-playbook--a-simple-framework-for-maximum-impact/</guid>
+      <description>Time flies, competition moves, and money runs out. This environment is the harsh reality that every startup confronts. With countless tasks to accomplish and limited resources, startups are perpetually in a race against time. The question is not whether you can do everything—you can&amp;rsquo;t—but how do you decide what to do first?&#xA;The art of prioritization is crucial for startup success, yet it must be more widely recognized and done appropriately.</description>
     </item>
-    
     <item>
       <title>Simplification: The Key to Scaling Engineering in Fast-Growing Startups</title>
-      <link>https://laurentparenteau.com/posts/simplification-the-key-to-scaling-engineering-in-fast-growing-startups/</link>
+      <link>https://laurentparenteau.com/posts/simplification--the-key-to-scaling-engineering-in-fast-growing-startups/</link>
       <pubDate>Thu, 01 Aug 2024 10:49:02 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/simplification-the-key-to-scaling-engineering-in-fast-growing-startups/</guid>
+      <guid>https://laurentparenteau.com/posts/simplification--the-key-to-scaling-engineering-in-fast-growing-startups/</guid>
       <description>In startups, rapid growth is the holy grail. Founders dream of the day their company takes off, experiencing exponential user growth, revenue, and market share. However, this dream scenario comes with its own set of challenges, particularly for engineering teams. Recently, I had an enlightening conversation with the head of engineering at a young startup experiencing this very situation. Their story is a valuable lesson for engineering leaders facing similar challenges in fast-growing environments.</description>
     </item>
-    
     <item>
       <title>The Crucial Role of Strategy for Engineering Leaders</title>
       <link>https://laurentparenteau.com/posts/the-crucial-role-of-strategy-for-engineering-leaders/</link>
       <pubDate>Tue, 23 Jul 2024 15:38:52 -0400</pubDate>
-      
       <guid>https://laurentparenteau.com/posts/the-crucial-role-of-strategy-for-engineering-leaders/</guid>
       <description>In the fast-paced world of technology and innovation, engineering leaders often navigate complex challenges and make critical decisions that impact their teams, projects, and organizations. While strategy is commonly associated with business executives, it&amp;rsquo;s equally crucial for engineering leaders to grasp and apply strategic thinking within their domain. Understanding strategy and its application can significantly enhance your effectiveness in navigating the complexities of your role and driving success for your organization.</description>
     </item>
-    
     <item>
       <title>Exponential Growth: Myth, Reality, and Strategic Considerations</title>
-      <link>https://laurentparenteau.com/posts/exponential-growth-myth-reality-and-strategic-considerations/</link>
+      <link>https://laurentparenteau.com/posts/exponential-growth--myth-reality-and-strategic-considerations/</link>
       <pubDate>Thu, 04 Jul 2024 11:37:11 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/exponential-growth-myth-reality-and-strategic-considerations/</guid>
+      <guid>https://laurentparenteau.com/posts/exponential-growth--myth-reality-and-strategic-considerations/</guid>
       <description>We&amp;rsquo;ve all heard the Indian story of the man who asked for his reward to be 1 grain of wheat placed on the 1st square of a chessboard and doubling the number of grains on each subsequent square. While there are only 64 squares, you&amp;rsquo;d need 2,000 times the world&amp;rsquo;s wheat production to provide that reward. This famous story shows our lack of intuition about exponential growth and its power.</description>
     </item>
-    
     <item>
       <title>The Tragic Tale of King Han: The Consequences of Ignored Counsel</title>
-      <link>https://laurentparenteau.com/posts/the-tragic-tale-of-king-han-the-consequences-of-ignored-counsel/</link>
+      <link>https://laurentparenteau.com/posts/the-tragic-tale-of-king-han--the-consequences-of-ignored-counsel/</link>
       <pubDate>Fri, 22 Mar 2024 07:06:19 -0400</pubDate>
-      
-      <guid>https://laurentparenteau.com/posts/the-tragic-tale-of-king-han-the-consequences-of-ignored-counsel/</guid>
-      <description>Once upon a time, in the kingdom of Wisdom Peak, there reigned a king known for his wisdom and prudence. This king, by the name of Han, dwelled in a magnificent palace nestled atop the tallest mountain in the realm. To reach his palace, one had to navigate a treacherous path that wound its way up the steep slopes.
-Accompanying King Han on his journey were his two trusted advisors: the elder sage, Master Li, and the younger scholar, Apprentice Zhou.</description>
+      <guid>https://laurentparenteau.com/posts/the-tragic-tale-of-king-han--the-consequences-of-ignored-counsel/</guid>
+      <description>Once upon a time, in the kingdom of Wisdom Peak, there reigned a king known for his wisdom and prudence. This king, by the name of Han, dwelled in a magnificent palace nestled atop the tallest mountain in the realm. To reach his palace, one had to navigate a treacherous path that wound its way up the steep slopes.&#xA;Accompanying King Han on his journey were his two trusted advisors: the elder sage, Master Li, and the younger scholar, Apprentice Zhou.</description>
     </item>
-    
     <item>
       <title>Picking the Right Tool for a Remote Engineering Team</title>
       <link>https://laurentparenteau.com/posts/picking-the-right-tool-for-a-remote-engineering-team/</link>
       <pubDate>Thu, 18 Mar 2021 20:34:31 -0400</pubDate>
-      
       <guid>https://laurentparenteau.com/posts/picking-the-right-tool-for-a-remote-engineering-team/</guid>
-      <description>The Problem
-When you have a remote engineering team, the tools you use are really important since you can’t use an office as a band-aid. We had some issues with our project management tools, where some information didn’t reach the relevant people. We needed to fix that to improve our productivity.
-Actions Taken
-My first action was to reach out to everyone involved and get more feedback on our current software engineering process, what’s working well and what isn’t.</description>
+      <description>The Problem&#xA;When you have a remote engineering team, the tools you use are really important since you can’t use an office as a band-aid. We had some issues with our project management tools, where some information didn’t reach the relevant people. We needed to fix that to improve our productivity.&#xA;Actions Taken&#xA;My first action was to reach out to everyone involved and get more feedback on our current software engineering process, what’s working well and what isn’t.</description>
     </item>
-    
     <item>
       <title>Minimal Tool Box for Remote Startups</title>
       <link>https://laurentparenteau.com/posts/minimal-tool-box-for-remote-startups/</link>
       <pubDate>Mon, 23 Sep 2019 19:06:29 -0400</pubDate>
-      
       <guid>https://laurentparenteau.com/posts/minimal-tool-box-for-remote-startups/</guid>
-      <description>For most things, whether a startup is remote or not doesn’t make much difference in what you need. The tools you need depends on what you are actually building, not how your business is organized. But there are 3 needs that are crucial for remote startups. They all revolve around communication.
-As the business and the team grows and mature, like all things the tools you used will evolve. Some will be added, some will be abandoned, that’s expected.</description>
+      <description>For most things, whether a startup is remote or not doesn’t make much difference in what you need. The tools you need depends on what you are actually building, not how your business is organized. But there are 3 needs that are crucial for remote startups. They all revolve around communication.&#xA;As the business and the team grows and mature, like all things the tools you used will evolve. Some will be added, some will be abandoned, that’s expected.</description>
     </item>
-    
     <item>
       <title>Building Your Initial Engineering Team</title>
       <link>https://laurentparenteau.com/posts/building-your-initial-engineering-team/</link>
       <pubDate>Fri, 02 Aug 2019 19:06:29 -0400</pubDate>
-      
       <guid>https://laurentparenteau.com/posts/building-your-initial-engineering-team/</guid>
-      <description>The Problem
-When I joined an early stage startup as the first engineer, one of my goals was to build out the initial engineering team we needed. Building that initial engineering team is really critical and it must be done right. Having an initial team that is great (or bad) will have a huge impact on the startup as a whole. So I had to be sure I was building the right team.</description>
+      <description>The Problem&#xA;When I joined an early stage startup as the first engineer, one of my goals was to build out the initial engineering team we needed. Building that initial engineering team is really critical and it must be done right. Having an initial team that is great (or bad) will have a huge impact on the startup as a whole. So I had to be sure I was building the right team.</description>
     </item>
-    
   </channel>
 </rss>
